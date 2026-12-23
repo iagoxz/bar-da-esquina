@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "blender": {
+      "command": "/Users/iagomoura/.local/bin/uvx",
+      "args": ["mcp-for-blender"],
+      "env": { "BLENDER_MCP_DISABLE_TELEMETRY": "true", "DISABLE_TELEMETRY": "true", "MCP_DISABLE_TELEMETRY": "true" }
+    },
+    "animstudio": {
+      "command": "node",
+      "args": ["/Users/iagomoura/repos/gamedev-tools/AnimStudio/mcp/server.mjs"],
+      "env": { "ANIMSTUDIO_PORT": "5280" }
+    }
+  }
+}

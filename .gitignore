@@ -1,0 +1,17 @@
+node_modules
+dist
+*.log
+# fontes brutas de arte (1 GB+): baixar de novo pelo pipeline, não versionar
+assets-src/rocketbox
+assets-src/out
+# referências visuais de terceiros: só para estudo local, nunca versionar nem distribuir
+assets-src/refs
+server/.dev-state*.json
+.DS_Store
+.env*
+.claude/settings.local.json
+# backups do Blender e cena acima do limite de 100 MB do GitHub
+*.blend1
+assets-src/vitrine.blend
+# gerado por `graphify update .`
+graphify-out

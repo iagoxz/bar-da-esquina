@@ -1,0 +1,32 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "dev",
+      "runtimeExecutable": "sh",
+      "runtimeArgs": [
+        "-c",
+        "PORT=3001 npm run dev"
+      ],
+      "port": 5173
+    },
+    {
+      "name": "server",
+      "runtimeExecutable": "sh",
+      "runtimeArgs": [
+        "-c",
+        "PORT=3101 npm run dev -w server"
+      ],
+      "port": 3101
+    },
+    {
+      "name": "client",
+      "runtimeExecutable": "sh",
+      "runtimeArgs": [
+        "-c",
+        "SERVER_PORT=3101 npm run dev -w client -- --port 5273 --strictPort"
+      ],
+      "port": 5273
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "K": 4.0,
+  "groups": {
+    "piso": "lm_piso.jpg",
+    "interno": "lm_interno.jpg",
+    "moveis": "lm_moveis.jpg",
+    "fachada": "lm_fachada.jpg",
+    "rua": "lm_rua.jpg"
+  },
+  "sun": {
+    "dir": [
+      0.3419059882412858,
+      0.4694715627858908,
+      0.8140618842832202
+    ],
+    "color": [
+      1.0,
+      0.74,
+      0.5
+    ],
+    "intensity": 5.0
+  },
+  "env": "env.hdr",
+  "glb": "bar.glb"
+}
